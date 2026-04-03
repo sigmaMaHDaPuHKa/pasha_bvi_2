@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+.expo/
+
+# Database
+*.sqlite3
+
+# Large model files (download separately)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+Qwen3-4B-Q4_K_M.gguf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Media uploads
+media/
+
+# Ollama
+Modelfile
+llm_offload/
+
+# Temp
+*.log
